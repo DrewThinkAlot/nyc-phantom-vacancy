@@ -30,4 +30,10 @@ Generates a professional forensic CSV (`distress_leads.csv`) containing:
 - Computed Indicators (is_phantom, is_zombie)
 
 ---
-*Created for NYC Real Estate Forensic Analysis.*
+## 🔓 Access the Verified Dataset
+
+This repository contains the **detection logic** used to identify phantom buildings.
+
+However, the raw data inputs (Local Law 84, ACRIS Master, ACRIS Parties) require significant cleaning, and the output requires manual verification to filter out false positives.
+
+**If you are an investor or broker and want the clean, verified list of 580+ distressed assets (including Owner Names, Debt Maturity Dates, and specific Distress Scores), you can download the full dataset here:**
