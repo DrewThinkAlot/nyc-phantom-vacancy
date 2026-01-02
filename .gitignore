@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.csv
+seed_distress.ts
+.env
+.DS_Store
+*.xlsx
+*.zip
+*.png
+*.pdf
+inspect_headers.js
+inspect_headers_v2.js
+check_es_header.js
